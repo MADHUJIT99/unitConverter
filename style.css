@@ -1,0 +1,82 @@
+body{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    font-weight: bolder;
+    height: 100vh;
+    background:linear-gradient(to bottom,rgb(124, 62, 200) 0%,wheat,grey 100%)  
+}
+h{
+    color: white;
+}
+.inpt-cls{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inpt{
+    margin-top: 20px;
+    width: 100px;
+    height: 100px;
+    border: solid 2px white;
+    color:white;
+    font-size: 50px;
+    margin-bottom: 20px;
+    background: none;
+    text-align: center;
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(255, 34, 0, 0.763);
+    transition:0.3s;
+    /* animation: blink 1s infinite; */
+}
+
+/* @keyframes blink{
+    0%{border-color: white;}
+    50%{border-color: #0ee00be7;}
+    100%{border-color: white;} */
+
+input:focus{
+    box-shadow: 0 0 15px rgba(255,255,0,1);
+    outline: none;  
+
+}
+button{
+    padding: 5px 10px;
+    background-color:white;
+    border: none;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    cursor:pointer; 
+}
+
+.len-otp,.vol-otp,.mass-otp{
+    width:400px;
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 5px;
+    
+}
+#len,#vol,#mass{
+    font-size: small;
+}
+.len-otp:hover{
+    background-color: blue;
+    color:coral;
+}
+.vol-otp:hover{
+    background-color: blue;
+    color:coral;
+}
+.mass-otp:hover{
+    background-color: blue;
+    color:coral;
+}
+button:hover{
+     background-color: blue;
+    color:coral;
+}
